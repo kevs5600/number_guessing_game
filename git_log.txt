@@ -1,0 +1,122 @@
+commit 62dae83575ff092c5ff1c1ba4a5fce7c2b6f8283
+Author: Kevin Aranda <kevin.aranda5600@gmail.com>
+Date:   Sun Sep 14 17:44:20 2025 -0400
+
+    fix: last fix
+
+commit 5449173a00bedeef577254a6d7da98b752aa6cba
+Merge: 8869e1e b52266d
+Author: Kevin Aranda <kevin.aranda5600@gmail.com>
+Date:   Sun Sep 14 17:21:35 2025 -0400
+
+    Merge branch 'fix/final-fix' into main
+
+commit 8869e1e2d6ca53efa03ad7b9448f19c48e5367ff
+Author: Kevin Aranda <kevin.aranda5600@gmail.com>
+Date:   Sun Sep 14 17:14:05 2025 -0400
+
+    fix: test echoes removed
+    
+    fix: asking for input each time
+
+commit b52266d16287e9d1bc0231daa38dffa5c1b84dff
+Author: Kevin Aranda <kevin.aranda5600@gmail.com>
+Date:   Sun Sep 14 17:16:36 2025 -0400
+
+    fix: asking for input each time
+
+commit 0653c034ec13747cf08e09c2ccf4557d50b6097d
+Author: Kevin Aranda <kevin.aranda5600@gmail.com>
+Date:   Sun Sep 14 17:14:05 2025 -0400
+
+    fix: test echoes removed
+
+commit eb6093345af92cb59ce79871d8b4e584f00dd192
+Author: Kevin Aranda <kevin.aranda5600@gmail.com>
+Date:   Sun Sep 14 17:08:59 2025 -0400
+
+    test: complet game tested remove test echos
+
+commit 50cad73551f0407c2dad5e41765878ba6b18ede3
+Author: Kevin Aranda <kevin.aranda5600@gmail.com>
+Date:   Sun Sep 14 17:00:32 2025 -0400
+
+    fix: loops changed
+
+commit 62df8e9bb35b7295478432d0c19ab4e32e2136f1
+Author: Kevin Aranda <kevin.aranda5600@gmail.com>
+Date:   Sun Sep 14 16:57:35 2025 -0400
+
+    test: change loops while to if
+
+commit d07dc0b63d2762451d6ed9f5e71a5beb569ac7a2
+Author: Kevin Aranda <kevin.aranda5600@gmail.com>
+Date:   Sun Sep 14 15:51:44 2025 -0400
+
+    feat:add final score
+
+commit 15384eaae0631f5059e8e7cbede3946d0be4c7a4
+Author: Kevin Aranda <kevin.aranda5600@gmail.com>
+Date:   Sun Sep 14 15:48:39 2025 -0400
+
+    refactor:games and try variables
+
+commit b627165d39a48848f61083353424c910c49051b5
+Author: Kevin Aranda <kevin.aranda5600@gmail.com>
+Date:   Sun Sep 14 15:39:19 2025 -0400
+
+    feat: add final info function
+
+commit 831bd5b62923061fb27603363242e647f8574e8b
+Author: Kevin Aranda <kevin.aranda5600@gmail.com>
+Date:   Sun Sep 14 15:25:29 2025 -0400
+
+    refactor: variables and calls changed
+
+commit 6613f22e19e3c8a1ba9699560346810a4dd05029
+Author: Kevin Aranda <kevin.aranda5600@gmail.com>
+Date:   Sun Sep 14 15:13:00 2025 -0400
+
+    feat: add main game functionality
+
+commit 8de62ef69537a195a1108f9cdb2fe7555f693ce2
+Author: Kevin Aranda <kevin.aranda5600@gmail.com>
+Date:   Sat Sep 13 18:01:12 2025 -0400
+
+    feat: add random number generator
+
+commit 3c3c72e33eb205be8a9ffa2fdd0ba043879edfe5
+Author: Kevin Aranda <kevin.aranda5600@gmail.com>
+Date:   Sat Sep 13 17:49:42 2025 -0400
+
+    feat: add user input main menu
+
+commit fda1fc85bf3628c36c9dc057bcfa14892e675321
+Author: Kevin Aranda <kevin.aranda5600@gmail.com>
+Date:   Sat Sep 13 17:47:10 2025 -0400
+
+    test: user adding tested
+
+commit 44446e1da4a969cb22eba709a0ac147ed689ceca
+Author: Kevin Aranda <kevin.aranda5600@gmail.com>
+Date:   Sat Sep 13 17:08:58 2025 -0400
+
+    feat: add user input main menu
+
+commit b1ad603b2df594377126817809706ac2213079ca
+Author: Kevin Aranda <kevin.aranda5600@gmail.com>
+Date:   Sat Sep 13 17:02:25 2025 -0400
+
+    feat: new user added to DB
+
+commit b02f7a2a5d454bbb0e1b210be1426c0c85f82517
+Author: Kevin Aranda <kevin.aranda5600@gmail.com>
+Date:   Sat Sep 13 16:46:29 2025 -0400
+
+    feat: add psql reference
+
+commit ace02774d952140ba1a38c7eed3f1f95c3a98d3a
+Author: Kevin Aranda <kevin.aranda5600@gmail.com>
+Date:   Sat Sep 13 16:35:13 2025 -0400
+
+    Initial commit
